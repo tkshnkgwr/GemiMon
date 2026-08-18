@@ -15,10 +15,10 @@ use wasm_bindgen::prelude::*;
 /// Rust 高速化エンジンのビルドバージョン文字列を返却します。
 ///
 /// # 戻り値
-/// 例: `"v1.3.3-rust-core"`
+/// 例: `"v1.4.0-rust-core"`
 #[wasm_bindgen]
 pub fn rust_engine_version() -> String {
-    "v1.3.3-rust-core".to_string()
+    "v1.4.0-rust-core".to_string()
 }
 
 /// 内部コア: クォータメトリクスの計算ロジック
@@ -124,7 +124,7 @@ mod tests {
     /// バージョン返却関数の検証
     #[test]
     fn test_rust_engine_version() {
-        assert_eq!(rust_engine_version(), "v1.3.3-rust-core");
+        assert_eq!(rust_engine_version(), "v1.4.0-rust-core");
     }
 
     /// JSON インターフェース経由でのクォータ計算検証

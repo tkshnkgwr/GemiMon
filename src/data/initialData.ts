@@ -2,7 +2,7 @@
 import { AppConfig, QuotaItem, DailyCostRecord, ModelUsage, NotificationLog } from '../types';
 
 export const defaultConfig: AppConfig = {
-  version: "1.0.0",
+  version: "1.4.0",
   currency: "JPY",
   jpyRate: 155.0,
   monthlyBudgetUSD: 50.0, // $50 ≈ ¥7,750
