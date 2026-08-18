@@ -1,0 +1,6 @@
+{
+  "name": "GemiMon",
+  "description": "GemiMon - Windows-native style lightweight dashboard monitoring Gemini & Claude quotas, 5h/1w resets, cost analytics, and budget alerts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
